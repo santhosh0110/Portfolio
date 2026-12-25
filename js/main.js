@@ -445,64 +445,103 @@
 
         // Structured project data strictly from Santhosh's resume
         const projectData = {
-            wms: {
-                title: "WMS – Shipment & Warehouse Management",
-                tech: "ASP.NET MVC • C# • SQL Server • SDLC",
-                scope: "Enterprise Logistics System",
-                overview: "Developed and maintained shipment and invoice modules to handle real-time enterprise logistics data processing and validation. The platform processes high volumes of cargo dispatches with automated rule-based verifications.",
-                contributions: [
-                    "Engineered robust shipment dispatch and invoicing workflows in ASP.NET MVC with C#.",
-                    "Implemented document upload and mandatory compliance validation to prevent dispatch errors.",
-                    "Optimized SQL Server stored procedures and transaction models for high-concurrency inventory locking.",
-                    "Actively supported User Acceptance Testing (UAT) and handled rapid resolution of production issues."
-                ]
-            },
-            bauth: {
-                title: "B-Auth – Centralized Authentication Platform",
-                tech: "Blazor • ASP.NET Core • MudBlazor • RBAC",
-                scope: "Security & Identity Management",
-                overview: "Engineered an enterprise authentication and authorization management platform designed to deliver role-based security across multiple internal applications and client portals.",
-                contributions: [
-                    "Constructed a centralized web administration portal using Blazor and MudBlazor UI components.",
-                    "Implemented comprehensive Role-Based Access Control (RBAC), claim-based authorization, and custom permissions.",
-                    "Built dynamic application configuration modules to manage tenant settings and user access rights.",
-                    "Accelerated code optimization, unit test generation, and refactoring using AI-assisted development tools."
-                ]
-            },
-            blink: {
-                title: "Blink – Banking Gateway Integration",
-                tech: "Blazor • MudBlazor • Banking APIs • Dynamic JSON",
-                scope: "Financial & Credit Gateway",
-                overview: "Integrated the Blink application with tier-1 banking credit gateway systems, allowing organizations to conduct high-security financial transactions, reconciliation, and automated credit assessments.",
-                contributions: [
-                    "Designed high-usability, responsive financial transaction interfaces using MudBlazor.",
-                    "Engineered flexible form builders capable of processing and validating complex nested JSON configurations.",
-                    "Built secure data import/export pipelines for batch credit ledger operations and compliance auditing.",
-                    "Ensured rigorous security, encryption, and validation for sensitive banking API payloads."
-                ]
-            },
             cast: {
                 title: "CAST – Cash Accounting Studio",
-                tech: "AWS Lambda • RabbitMQ • ASP.NET Core • Serverless",
-                scope: "FinTech & Cloud Reconciliation",
-                overview: "Cash Accounting Studio is a core financial reconciliation system utilized by reconciliation teams to process high-volume bank statements, trade matching, and accounting workflows.",
+                tech: "AWS Lambda • RabbitMQ",
+                scope: "Cloud Serverless & Financial Reconciliation",
+                overview: "Financial reconciliation studio handling cash accounting workflows, migrated from legacy backend services to a serverless AWS Lambda architecture with RabbitMQ asynchronous messaging.",
                 contributions: [
-                    "Migrated mission-critical legacy backend accounting services to serverless AWS Lambda architecture.",
-                    "Dramatically improved system throughput, auto-scaling elasticity, and reduced cloud operational expenditure.",
-                    "Integrated RabbitMQ as an asynchronous message broker to decouple ledger imports from reporting pipelines.",
-                    "Leveraged AI coding assistants to quickly troubleshoot complex financial matching algorithms."
+                    "Led migration of backend reconciliation services to AWS Lambda serverless architecture.",
+                    "Reduced infrastructure costs by 30% through serverless scaling and resource optimization.",
+                    "Implemented RabbitMQ asynchronous messaging to improve peak-load scalability and troubleshooting."
                 ]
             },
             cscan: {
-                title: "C-Scan – AI-Powered Receipt Scanning & OCR",
-                tech: "Python • Tesseract OCR • OpenCV • Image Pipelines",
+                title: "C-Scan – Receipt Scanning & OCR System",
+                tech: "Python • Tesseract OCR • OpenCV",
                 scope: "Computer Vision & Automation",
-                overview: "An AI-powered receipt scanning and automated optical character recognition solution built to eliminate manual invoice entry for expense management systems.",
+                overview: "An automated receipt and invoice extraction solution combining OpenCV image preprocessing with Tesseract OCR to eliminate manual data entry.",
                 contributions: [
-                    "Constructed an automated image preprocessing pipeline utilizing OpenCV (deskewing, noise removal, binarization).",
-                    "Integrated Tesseract OCR with custom regex parsers to accurately extract merchant, date, tax, and line-item totals.",
-                    "Significantly reduced manual data entry overhead while achieving high extraction precision across varied camera shots.",
-                    "Applied AI-assisted workflow automation to speed up computer vision algorithm iteration."
+                    "Built an OpenCV preprocessing pipeline for noise reduction, skew correction, and text enhancement.",
+                    "Integrated Tesseract OCR for accurate automated receipt and invoice data extraction.",
+                    "Cut manual data entry effort by 60%."
+                ]
+            },
+            blink: {
+                title: "Blink – Banking Credit Gateway Integration",
+                tech: "MudBlazor • JSON • Banking Gateways",
+                scope: "FinTech & Credit Gateway Integration",
+                overview: "Integrated Blink with external banking credit gateways to support reliable financial workflows, dynamic form configurations, and data import/export operations.",
+                contributions: [
+                    "Integrated Blink with external banking credit gateways achieving zero critical post-launch incidents.",
+                    "Built responsive MudBlazor UIs featuring dynamic forms and complex JSON configuration support.",
+                    "Developed reliable data import/export workflows for financial operations."
+                ]
+            },
+            wms: {
+                title: "WMS – Warehouse Management System",
+                tech: "ASP.NET MVC • C# • .NET Framework • SQL Server • jQuery • Kendo UI • AJAX",
+                scope: "Enterprise Logistics System",
+                overview: "Enterprise warehouse management platform handling shipment tracking, invoicing, and mandatory pre-approval document compliance validations.",
+                contributions: [
+                    "Built shipment tracking and invoice modules using ASP.NET MVC, C#, and .NET Framework.",
+                    "Developed SQL Server stored procedures for reliable warehouse and transaction data handling.",
+                    "Created interactive Kendo UI/AJAX views with mandatory pre-approval document compliance validation, reducing shipment errors by 20%."
+                ]
+            },
+            cmis: {
+                title: "CMIS – Cash Management Information System",
+                tech: "ASP.NET Web Forms • .NET Framework 4.8.1 • C# • SQL Server • JS/CSS • IIS",
+                scope: "Multi-Branch Cash Management",
+                overview: "Multi-branch cash management web application maintained and enhanced for operational reporting, IIS deployment stability, and security compliance.",
+                contributions: [
+                    "Maintained and enhanced multi-branch CMIS GridView UIs and Excel export functionality.",
+                    "Managed IIS caching and production deployments across enterprise environments.",
+                    "Remediated security vulnerabilities via Content Security Policy (CSP) and third-party library updates."
+                ]
+            },
+            travel: {
+                title: "Travel Expense Management System",
+                tech: "C# • ASP.NET Core • Blazor • MudBlazor • EF Core • SQL Server • HTML/CSS",
+                scope: "Enterprise Workflow Portal",
+                overview: "End-to-end travel request, expense submission, approval workflow, and reimbursement portal built with Blazor, MudBlazor, and Entity Framework Core.",
+                contributions: [
+                    "Developed end-to-end travel request, expense submission, approval, and reimbursement workflows.",
+                    "Built dynamic forms, tables, and dialogs using Blazor and MudBlazor with responsive HTML/CSS styling.",
+                    "Implemented client/server validation backed by Entity Framework Core and SQL Server."
+                ]
+            },
+            banking: {
+                title: "Banking / Receipt Management Application",
+                tech: "C# • .NET • .NET MAUI • SQLite • SQL Server",
+                scope: "Cross-Platform Mobile Application",
+                overview: "A .NET MAUI mobile application for ledger-based bank receipt processing and receipt image capture/management with offline-ready local storage.",
+                contributions: [
+                    "Developed a .NET MAUI mobile application for ledger-based bank receipt processing.",
+                    "Implemented receipt image capture and management features for field and banking workflows.",
+                    "Integrated SQLite local persistence with SQL Server backend synchronization."
+                ]
+            },
+            sftp: {
+                title: "SFTP File Transfer Automation",
+                tech: "C# • .NET • WinSCP .NET Assembly • MailKit • Windows Task Scheduler",
+                scope: "Secure Enterprise Automation",
+                overview: "Scheduled C# console utility automating secure Excel report transfers over SFTP with key-based authentication, structured logging, and automated email notifications.",
+                contributions: [
+                    "Built a scheduled C# console utility using WinSCP .NET Assembly and Windows Task Scheduler.",
+                    "Implemented PPK private-key authentication, structured logging, and configuration management.",
+                    "Integrated MailKit email alerts to notify stakeholders of transfer results and exceptions."
+                ]
+            },
+            bauth: {
+                title: "B-Auth – Authentication & Authorization Platform",
+                tech: "Blazor • ASP.NET Core • C# • MudBlazor",
+                scope: "Security & Identity Management",
+                overview: "Centralized security portal built to manage application settings, user access, and role-based permissions across enterprise applications.",
+                contributions: [
+                    "Built and maintained a centralized security portal using Blazor, ASP.NET Core, C#, and MudBlazor.",
+                    "Managed application settings and user access policies across multiple enterprise systems.",
+                    "Implemented role-based permissions (RBAC) for consistent access governance."
                 ]
             }
         };
@@ -581,7 +620,7 @@
         // Copy Email to Clipboard
         if (copyBtn) {
             copyBtn.addEventListener('click', () => {
-                const email = 'santhoshgandhim@gmail.com';
+                const email = 'msanthoshgandhi@gmail.com';
                 navigator.clipboard.writeText(email).then(() => {
                     const originalTitle = copyBtn.getAttribute('title') || 'Copy';
                     copyBtn.innerHTML = '<i class="fa-solid fa-check" style="color: #10b981;"></i>';
@@ -645,13 +684,13 @@
                     // Fallback to mailto
                     showFeedback("Message received! Opening your email client to verify dispatch...", "success");
                     setTimeout(() => {
-                        window.location.href = `mailto:santhoshgandhim@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message)}`;
+                        window.location.href = `mailto:msanthoshgandhi@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message)}`;
                     }, 1200);
                 }
             } catch (err) {
                 // Offline or blocked network fallback
                 showFeedback("Opening default email client to send your message...", "success");
-                window.location.href = `mailto:santhoshgandhim@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message)}`;
+                window.location.href = `mailto:msanthoshgandhi@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message)}`;
             } finally {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnText;
